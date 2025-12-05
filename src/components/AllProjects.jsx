@@ -1,104 +1,41 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { Github, ExternalLink, ArrowLeft } from "lucide-react";
-import notesAppImg from "../assets/notesAppImg.png";
-import foodDeliveryImg from "../assets/foodDeliveryImg.png";
-import ecommerceImg from "../assets/ecommerceImg.png";
-import farmyImg from "../assets/farmyImg.png";
-import coffeeImg from "../assets/coffeImg.png";
-import flowers from "../assets/flowers.png";
-import furniture from "../assets/furniture.png";
-import soccer from "../assets/soccer.png";
-import rentx from "../assets/rentx.png";
+import stock from "../assets/stock.png";
+import heart from "../assets/heart.png";
+import customer from "../assets/customer.png";
 
 const allProjects = [
   {
-    id: 1,
-    title: "Notes App",
-    description: "A full-stack note-taking app with authentication, CRUD, and clean UI.",
-    image: notesAppImg,
-    tags: ["Java", "Spring Boot", "React", "Tailwind CSS"],
-    demoUrl: "#",
-    githubUrl: "https://github.com/Delli-Ganesh-1356/Notes-app",
-  },
-  {
-    id: 2,
-    title: "Food Delivery App",
-    description: "Food ordering app with cart, real-time tracking, and payments.",
-    image: foodDeliveryImg,
-    tags: ["React", "Java", "Spring Boot", "Express", "MongoDB", "Tailwind CSS"],
-    demoUrl: "#",
-    githubUrl: "https://github.com/Delli-Ganesh-1356/Food-Delivery-App",
-  },
-  {
-    id: 3,
-    title: "E-Commerce App",
-    description: "E-commerce platform with cart, checkout, and order history.",
-    image: ecommerceImg,
-    tags: ["Java", "Spring Boot", "React", "Tailwind CSS", "MySQL"],
-    demoUrl: "#",
-    githubUrl: "https://github.com/Delli-Ganesh-1356/E-Commerce-App",
-  },
-   {
-    id: 4,
-    title: "Farmy - Fruits & Vegetables",
-    description:
-      "A responsive e-commerce website for fruits and vegetables with product showcase, categories, and customer reviews.",
-    image: farmyImg,
-    tags: ["HTML", "CSS", "JavaScript", "Swiper.js", "Boxicons"],
-    demoUrl: "#", // Add demo URL if available
-    githubUrl: "#", // Add GitHub repo URL if available
-  },
-  {
-    id: 5,
-    title: "Coffee Shop",
-    description:
-      "A responsive Coffee Shop landing page with product showcase, customer reviews, and contact information.",
-    image: coffeeImg,
-    tags: ["HTML", "CSS", "JavaScript", "Boxicons"],
-    demoUrl: "#", // add demo link if available
-    githubUrl: "#", // add GitHub repo if available
-  },
-  {
-    id: 6,
-    title: "Flower Shop",
-    description:
-      "A fully responsive Flower Shop landing page with featured products, services, offers, and contact section.",
-    image: flowers,
-    tags: ["HTML", "CSS", "JavaScript", "Bootstrap", "Boxicons"],
-    demoUrl: "#", // Add live demo link if available
-    githubUrl: "#", // Add GitHub link if available
-  },
-  {
-    id: 7,
-    title: "Rent X ",
-    description:
-      "A fully responsive House Rental landing page with featured products, services, offers, and contact section.",
-    image: rentx,
-    tags: ["HTML", "CSS", "JavaScript", "Bootstrap", "Boxicons"],
-    demoUrl: "#", // Add live demo link if available
-    githubUrl: "#", // Add GitHub link if available
-  },
-  {
-    id: 8,
-    title: "Furniture Space ",
-    description:
-      "A fully responsive Furniture Shop landing page with featured products, services, offers, and contact section.",
-    image: furniture,
-    tags: ["HTML", "CSS", "JavaScript", "Bootstrap", "Boxicons"],
-    demoUrl: "#", // Add live demo link if available
-    githubUrl: "#", // Add GitHub link if available
-  },
-  {
-    id: 9,
-    title: "Soccer Space ",
-    description:
-      "A fully responsive Soccer academy landing page with featured products, services, offers, and contact section.",
-    image: soccer,
-    tags: ["HTML", "CSS", "JavaScript", "Bootstrap", "Boxicons"],
-    demoUrl: "#", // Add live demo link if available
-    githubUrl: "#", // Add GitHub link if available
-  },
+      id: 1,
+      title: "Stock Market App",
+      description:
+        "AI-powered system that predicts stock market trends using sentiment analysis of real-time social media data.",
+      image: stock,
+      tags: ["ML", "NLP", "Sentiment", "Python", "Streamlit","Pandas"],
+      demoUrl: "#",
+      githubUrl: "https://github.com/nkmani2002/Predicting-Stock-Market-behaviour-using-Social-Sentiments",
+    },
+    {
+      id: 2,
+      title: "Heart Attack Prediction App",
+      description:
+        "Machine learning–based system that predicts heart attack risk using medical data and health indicators.",
+      image: heart,
+      tags: ["ML", "Python", "Healthcare", "Prediction", "Scikit-Learn"],
+      demoUrl: "#",
+      githubUrl: "https://github.com/nkmani2002/Heart-Attack-Prediction",
+    },
+    {
+      id: 3,
+      title: "Custmer Segmentation App",
+      description:
+        "Unsupervised ML model that segments customers into meaningful groups based on purchasing behavior and demographics.",
+      image: customer,
+      tags: ["ML", "Unsupervised", "K-Means", "Python", "Clustering", "Data Analysis"],
+      demoUrl: "#",
+      githubUrl: "https://github.com/nkmani2002/-Customer-Segmentation-Using-Unsupervised-Learning",
+    },
 ];
 
 const AllProjects = () => {

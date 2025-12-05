@@ -13,19 +13,18 @@ export const HeroSection = () => {
             <span className="opacity-0 animate-fade-in"> Hi, I'm</span>
             <span className="text-primary opacity-0 animate-fade-in-delay-1">
               {" "}
-              Delli
+              Manikandan
             </span>
             <span className="text-gradient ml-2 opacity-0 animate-fade-in-delay-2">
               {" "}
-              Ganesh
-            </span>
+                          </span>
           </h1>
 
           {/* Subtext */}
           <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-3 fw-2">
-            Java Full Stack Developer | Skilled in Spring Boot, React.js, SQL, and MongoDB.  
-            Experienced in building scalable web apps, REST APIs, authentication with JWT,  
-            and deploying to AWS. Passionate about creating efficient and reliable solutions.
+             Entry-level AI/ML Engineer skilled in Python, Machine Learning, Deep Learning, SQL, and Data Analysis. Strong
+             problem-solving abilities and a keen interest in applying AI models to meaningful use cases. Highly motivated,
+             adaptable, and committed to continuous learning.
           </p>
 
           {/* Buttons */}
@@ -34,7 +33,7 @@ export const HeroSection = () => {
               View My Work
             </a>
             <a
-              href="mailto:delliganeshofficial@gmail.com"
+              href="mailto:mkmani2209@gmail.com"
               className="cosmic-button w-full sm:w-auto"
             >
               Hire Me

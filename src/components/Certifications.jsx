@@ -1,20 +1,19 @@
-import React from "react";
 
 export const Certifications = () => {
   const certs = [
     {
-      title: "Full Stack Java Developer",
-      issuer: "Greens Technologies",
-      date: "April 2025",
-      link: "https://pdflink.to/delli-ganesh-java-full-stack/",
-      image: "../Java_Full_Stack.png",
+      title: "Java Fundamentals",
+      issuer: "IBM",
+      date: "JAN 2024",
+      link: "https://pdflink.to/java-fundamentals/",
+      image: "../Java_Fundamentals.png",
     },
     {
-      title: "SQL Basic",
+      title: "Python Basic",
       issuer: "Hacker Rank",
-      date: "Sep 2025",
-      link: "https://pdflink.to/delli-ganesh-sql-basic/",
-      image: "../SQL_Basic.png",
+      date: "MAY 2025",
+      link: "https://pdflink.to/python-basic/",
+      image: "../Python_Basic.png",
     },
   ];
 

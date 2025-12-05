@@ -1,40 +1,40 @@
 import { ArrowRight, ExternalLink, Github } from "lucide-react";
 import { Link } from "react-router-dom";
-import notesAppImg from "../assets/notesAppImg.png";
-import foodDeliveryImg from "../assets/foodDeliveryImg.png";
-import ecommerceImg from "../assets/ecommerceImg.png";
+import stock from "../assets/stock.png";
+import heart from "../assets/heart.png";
+import customer from "../assets/customer.png";
 
 
 const projects = [
   {
     id: 1,
-    title: "Notes App",
+    title: "Stock Market App",
     description:
-      "A full-stack note-taking web application with authentication, CRUD operations, and a clean UI.",
-    image: notesAppImg,
-    tags: ["Java", "Spring Boot", "React", "Tailwind CSS"],
+      "AI-powered system that predicts stock market trends using sentiment analysis of real-time social media data.",
+    image: stock,
+    tags: ["ML", "NLP", "Sentiment", "Python", "Streamlit","Pandas"],
     demoUrl: "#",
-    githubUrl: "https://github.com/Delli-Ganesh-1356/Notes-app",
+    githubUrl: "https://github.com/nkmani2002/Predicting-Stock-Market-behaviour-using-Social-Sentiments",
   },
   {
     id: 2,
-    title: "Food Delivery App",
+    title: "Heart Attack Prediction App",
     description:
-      "A food ordering app with cart management, real-time order tracking, and secure payments.",
-    image: foodDeliveryImg,
-    tags: ["React", "Java", "Spring Boot", "Express", "MongoDB", "Tailwind CSS"],
+      "Machine learning–based system that predicts heart attack risk using medical data and health indicators.",
+    image: heart,
+    tags: ["ML", "Python", "Healthcare", "Prediction"],
     demoUrl: "#",
-    githubUrl: "https://github.com/Delli-Ganesh-1356/Food-Delivery-App",
+    githubUrl: "https://github.com/nkmani2002/Heart-Attack-Prediction",
   },
   {
     id: 3,
-    title: "E-Commerce App",
+    title: "Custmer Segmentation App",
     description:
-      "An e-commerce platform with product listings, cart, checkout, and order history features.",
-    image: ecommerceImg,
-    tags: ["Java", "Spring Boot", "React", "Tailwind CSS", "MySQL"],
+      "Unsupervised ML model that segments customers into meaningful groups based on purchasing behavior and demographics.",
+    image: customer,
+    tags: ["ML", "Unsupervised", "K-Means", "Python", "Clustering", "Data Analysis"],
     demoUrl: "#",
-    githubUrl: "https://github.com/Delli-Ganesh-1356/E-Commerce-App",
+    githubUrl: "https://github.com/nkmani2002/-Customer-Segmentation-Using-Unsupervised-Learning",
   },
 ];
 
@@ -123,7 +123,7 @@ export const ProjectsSection = () => {
             className="cosmic-button w-fit flex items-center gap-2"
             target="_blank"
             rel="noopener noreferrer"
-            href="https://github.com/Delli-Ganesh-1356"
+            href="https://github.com/nkmani2002"
           >
             Check My Github <ArrowRight size={16} />
           </a>

@@ -1,7 +1,7 @@
-import { Sun, Moon, Menu, X } from "lucide-react";
+import { cn } from "@/lib/utils";
+import { Menu, Moon, Sun, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { cn } from "@/lib/utils";
 
 const navItems = [
   { name: "Home", href: "/" },
@@ -47,7 +47,7 @@ export const Navbar = ({ darkMode, setDarkMode }) => {
     >
       <div className="container flex items-center justify-between">
         <Link to="/" className="text-xl font-bold text-primary flex items-center">
-          <span className="text-glow text-foreground">Delli Ganesh</span> Portfolio
+          <span className="text-glow text-foreground">Manikandan </span><span className="mx-3"> Portfolio</span>
         </Link>
 
         <div className="hidden md:flex items-center space-x-8">

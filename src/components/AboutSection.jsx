@@ -11,17 +11,15 @@ export const AboutSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h3 className="text-2xl font-semibold">
-              Aspiring Java Developer & Problem Solver
+              Aspiring AI/ML Engineer & Problem Solver
             </h3>
 
             <p className="text-muted-foreground">
-              I am a Java developer fresher with a strong foundation in Java, Spring Boot, and web development.
-              I am passionate about building scalable and efficient applications and learning cutting-edge technologies.
+              I am an AI/ML Engineer fresher with strong skills in Python, Machine Learning, Deep Learning, and Data Analysis. I am passionate about building intelligent solutions and continuously learning new technologies to solve real-world problems.
             </p>
 
             <p className="text-muted-foreground">
-              I have completed multiple projects including web applications and backend services, focusing on clean code,
-              performance, and practical problem solving.
+              I have worked on multiple AI/ML projects focused on model development, data processing, and real-world problem solving.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -30,8 +28,8 @@ export const AboutSection = () => {
               </a>
 
               <a
-                href="/Delli_Ganesh_V.pdf" // replace with your actual resume path
-                className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
+                href="/CV.pdf" // replace with your actual resume path
+                className="px-6 py-2 rounded-full border border-primary text-white hover:bg-white/10 transition-colors duration-300 cosmic-button"
                 target="_blank"
               >
                 Download CV
@@ -46,9 +44,9 @@ export const AboutSection = () => {
                   <Code className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Java Development</h4>
+                  <h4 className="font-semibold text-lg">AI & Machine Learning</h4>
                   <p className="text-muted-foreground">
-                    Building backend applications using Java, Spring Boot, and RESTful APIs.
+                    Building ML models using Python, Machine Learning, Deep Learning, and Data Analysis to solve real-world problems.
                   </p>
                 </div>
               </div>
@@ -60,9 +58,9 @@ export const AboutSection = () => {
                   <User className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Frontend & UI/UX</h4>
+                  <h4 className="font-semibold text-lg">Data Processing & Visualization</h4>
                   <p className="text-muted-foreground">
-                    Implementing responsive UI using React, Tailwind, and modern frontend practices.
+                    Working with data preprocessing, feature engineering, and visualization using Pandas, NumPy, Matplotlib, and Seaborn.
                   </p>
                 </div>
               </div>
@@ -77,7 +75,7 @@ export const AboutSection = () => {
                 <div className="text-left">
                   <h4 className="font-semibold text-lg">Projects & Learning</h4>
                   <p className="text-muted-foreground">
-                    Completing practical projects to enhance skills in Java, Spring Boot, React, and full-stack development.
+                    Completing practical AI/ML projects involving model development, evaluation, and deployment to enhance hands-on skills.
                   </p>
                 </div>
               </div>

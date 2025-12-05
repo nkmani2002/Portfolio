@@ -2,42 +2,35 @@ import { useState } from "react";
 import { cn } from "@/lib/utils";
 
 const skills = [
-  // Languages
-  { name: "Java", level: 90, category: "backend" },
-  { name: "JavaScript (ES6+)", level: 85, category: "frontend" },
-  { name: "HTML/CSS", level: 90, category: "frontend" },
-  { name: "SQL", level: 95, category: "backend" },
+  // Machine Learning & Deep Learning
+  { name: "Machine Learning", level: 80, category: "Machine Learning & Deep Learning" },
+  { name: "Deep Learning", level: 60, category: "Machine Learning & Deep Learning" },
+  { name: "NLP(Basics)", level: 80, category: "Machine Learning & Deep Learning" },
+  { name: "Computer Vision(Basics)", level: 80, category: "Machine Learning & Deep Learning" },
+  { name: "Model Evaluation & Tuning", level: 80, category: "Machine Learning & Deep Learning" },
 
-  // Frameworks
-  { name: "Spring Boot", level: 85, category: "backend" },
-  { name: "React.js", level: 80, category: "frontend" },
-  { name: "Bootstrap", level: 80, category: "frontend" },
-  { name: "JSP/Servlets", level: 75, category: "backend" },
+  // Data Processing & Analysis
+  { name: "Data Analysis", level: 85, category: "Data Processing & Analysis" },
+  { name: "NumPy", level: 80, category: "Data Processing & Analysis" },
+  { name: "Pandas", level: 80, category: "Data Processing & Analysis" },
+  { name: "SQL", level: 75, category: "Data Processing & Analysis" },
+  { name: "Data Preprocessing", level: 75, category: "Data Processing & Analysis" },
 
-  // Databases
-  { name: "MySQL", level: 90, category: "backend" },
-  { name: "MongoDB", level: 80, category: "backend" },
+  // Tools & Libraries
+  { name: "TensorFlow / Keras", level: 60, category: "Tools & Libraries" },
+  { name: "Matplotlib / Seaborn", level: 80, category: "Tools & Libraries" },
+  { name: "Scikit-Learn", level: 90, category: "Tools & Libraries" },
+  { name: "Jupyter Notebook", level: 70, category: "Tools & Libraries" },
+  { name: "Streamlit", level: 70, category: "Tools & Libraries" },
+  { name: "Git/GitHub", level: 75, category: "Tools & Libraries" },
 
-  // Tools & Platforms
-  { name: "Git/GitHub", level: 90, category: "tools" },
-  { name: "VS Code", level: 95, category: "tools" },
-  { name: "AWS (S3)", level: 70, category: "tools" },
-  { name: "Docker", level: 65, category: "tools" },
-  { name: "Postman", level: 80, category: "tools" },
-  { name: "Tomcat", level: 75, category: "tools" },
+  // Programming
+  { name: "Python", level: 90, category: "Programming" },
 
-  // Concepts
-  { name: "REST APIs", level: 90, category: "concepts" },
-  { name: "Microservices", level: 70, category: "concepts" },
-  { name: "JWT/Spring Security", level: 70, category: "concepts" },
-  { name: "MVC", level: 75, category: "concepts" },
-  { name: "Agile/Scrum", level: 70, category: "concepts" },
-  { name: "CI/CD", level: 65, category: "concepts" },
-  { name: "Unit Testing (JUnit/TestNG)", level: 70, category: "concepts" },
-  { name: "API Documentation (Swagger/Postman)", level: 70, category: "concepts" },
+  
 ];
 
-const categories = ["all", "frontend", "backend", "tools", "concepts"];
+const categories = ["all", "Machine Learning & Deep Learning", "Data Processing & Analysis", "Tools & Libraries", "Programming"];
 
 export const SkillsSection = () => {
   const [activeCategory, setActiveCategory] = useState("all");

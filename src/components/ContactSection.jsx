@@ -54,10 +54,10 @@ export const ContactSection = () => {
                 <div>
                   <h4 className="font-medium"> Email</h4>
                   <a
-                    href="mailto:delliganeshofficial@gmail.com"
+                    href="mkmani2209@gmail.com"
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    delliganeshofficial@gmail.com 
+                    mkmani2209@gmail.com 
                   </a>
                 </div>
               </div>
@@ -72,7 +72,7 @@ export const ContactSection = () => {
                     href="tel:+91-XXXXXXXXXX"
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    +91-6369808739
+                    +91-7339347768
                   </a>
                 </div>
               </div>
@@ -93,10 +93,10 @@ export const ContactSection = () => {
             <div className="pt-8">
               <h4 className="font-medium mb-4"> Connect With Me</h4>
               <div className="flex space-x-4 justify-center">
-                <a href="https://www.linkedin.com/in/delli-ganesh-v/" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.linkedin.com/in/manikandan8/" target="_blank" rel="noopener noreferrer">
                   <Linkedin />
                 </a>
-                <a href="https://twitter.com/yourhandle" target="_blank" rel="noopener noreferrer">
+                <a href="https://github.com/nkmani2002" target="_blank" rel="noopener noreferrer">
                   <Github />
                 </a>
                 <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener noreferrer">
@@ -120,7 +120,7 @@ export const ContactSection = () => {
                   name="name"
                   required
                   className="w-full px-4 py-3 rounded-md border border-input bg-background focus:outline-none focus:ring-2 focus:ring-primary"
-                  placeholder="Ganesh Delli..."
+                  placeholder="Manikandan..."
                 />
               </div>
 
@@ -134,7 +134,7 @@ export const ContactSection = () => {
                   name="email"
                   required
                   className="w-full px-4 py-3 rounded-md border border-input bg-background focus:outline-none focus:ring-2 focus:ring-primary"
-                  placeholder="delli.ganesh@example.com"
+                  placeholder="mani45@example.com"
                 />
               </div>
 
